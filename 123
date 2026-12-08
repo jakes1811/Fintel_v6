@@ -1,0 +1,352 @@
+
+[fintel] Using existing Kafka at 127.0.0.1:9092
+[fintel] infrastructure running
+================================================================
+ FinTel mode LIVE_TICK=false  Spark local[2]  heap 3g
+ Dashboard: http://127.0.0.1:8501  - opens in about a minute
+ Stop: press Ctrl+C once, wait for shutdown, answer N, then run stop.bat
+================================================================
+2026-12-08 12:18:24.931 IST INFO fintel_v6.common.infra PostgreSQL ready 0.2s after readiness checks began
+2026-12-08 12:18:24.936 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-08 12:18:24.941 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-08 12:18:24.941 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-08 12:18:24.962 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-08 12:18:24.963 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-08 12:18:24.964 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection.
+2026-12-08 12:18:24.974 IST INFO fintel_v6.common.infra Kafka partition readiness {'market-ticks-sim': '3/3', 'raw-news-events-sim': '3/3'}
+2026-12-08 12:18:24.974 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-2.3.3, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection.
+2026-12-08 12:18:24.975 IST INFO fintel_v6.common.infra Kafka ready 0.3s after readiness checks began
+2026-12-08 12:18:25.180 IST INFO fintel_v6.common.infra NSE registry ready 0.5s after readiness checks began
+2026-12-08 12:18:25.453 IST INFO __main__ START engine pid=23428
+2026-12-08 12:18:25.513 IST INFO __main__ START news pid=3800
+2026-12-08 12:18:25.572 IST INFO __main__ START stock pid=3496
+2026-12-08 12:18:25.643 IST INFO __main__ START dashboard pid=19612
+2026-12-08 12:18:28.477 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-08 12:18:28.483 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-08 12:18:28.486 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-08 12:18:28.487 IST INFO kafka.producer.kafka <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-12-08 12:18:28.487 IST INFO kafka.producer.kafka <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Overriding the default 'max_in_flight_requests_per_connection' to 1 since idempontence is enabled.
+2026-12-08 12:18:28.495 IST INFO kafka.producer.transaction_manager ProducerId set to 9004 with epoch 0
+2026-12-08 12:18:28.573 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-08 12:18:28.586 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-08 12:18:28.589 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-08 12:18:28.590 IST INFO kafka.producer.kafka <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Instantiated an idempotent producer.
+2026-12-08 12:18:28.592 IST INFO kafka.producer.kafka <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Overriding the default 'max_in_flight_requests_per_connection' to 1 since idempontence is enabled.
+2026-12-08 12:18:28.616 IST INFO kafka.producer.transaction_manager ProducerId set to 9005 with epoch 0
+2026-12-08 12:18:28.747 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-08 12:18:28.749 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-08 12:18:28.749 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection.
+2026-12-08 12:18:30.487 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-08 12:18:30.493 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-12-08 12:18:30.495 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection.
+2026-12-08 12:18:31.145 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712511122605500 input=1 output=0 duration=2166.5ms (2.167s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2166.494999983115, 'queue_age_ms': 154918.6818599701} ==========
+2026-12-08 12:18:31.239 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712511219284300 input=1 output=0 duration=2714.6ms (2.715s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2714.571499993326, 'queue_age_ms': 154466.27497673035} ==========
+2026-12-08 12:18:31.343 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712511326930600 input=1 output=0 duration=2817.2ms (2.817s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2817.218000011053, 'queue_age_ms': 154471.697807312} ==========
+2026-12-08 12:18:31.350 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712511313929100 input=1 output=0 duration=2783.0ms (2.783s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2782.9850999987684, 'queue_age_ms': 154493.81184577942} ==========
+2026-12-08 12:18:31.459 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712511437219000 input=1 output=0 duration=2880.9ms (2.881s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2880.844100000104, 'queue_age_ms': 154518.2909965515} ==========
+2026-12-08 12:18:31.627 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712511620 input=1 output=1 duration=2660.7ms (2.661s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:32.224 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712512206 input=1 output=1 duration=3233.9ms (3.234s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:32.470 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712512454 input=1 output=1 duration=3474.8ms (3.475s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:32.778 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712512756 input=1 output=1 duration=3768.7ms (3.769s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:33.605 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=51 input=75 output=None duration=23514.8ms (23.515s) {'slots': 51, 'schedule_p95_ms': 28.000000020256266, 'schedule_max_ms': 46.000000002095476} ==========
+2026-12-08 12:18:33.637 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=0 input=69 output=69 duration=5045.6ms (5.046s) {'pending': 8} ==========
+2026-12-08 12:18:33.747 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=0 input=46 output=46 duration=5186.2ms (5.186s) {'pending': 112} ==========
+2026-12-08 12:18:35.709 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | RETRY | batch=1796712515687522600 input=1 output=0 duration=2079.0ms (2.079s) {'reason': 'HTTP_429', 'attempt': 1, 'network_ms': 2078.982900013216, 'queue_age_ms': 610.2735996246338} ==========
+2026-12-08 12:18:36.088 Uvicorn server started on 127.0.0.1:8501
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8501
+2026-12-08 12:18:37.013 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712517007 input=31 output=31 duration=6716.7ms (6.717s) {} ==========
+
+2026-12-08 12:18:37.501 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712517477 input=1 output=1 duration=4698.1ms (4.698s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:37.573 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712517549 input=45 output=45 duration=7220.0ms (7.220s) {} ==========
+2026-12-08 12:18:38.019 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712517995 input=1 output=1 duration=5216.4ms (5.216s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:38.110 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712518086 input=41 output=41 duration=7719.9ms (7.720s) {} ==========
+2026-12-08 12:18:38.422 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712518415 input=1 output=1 duration=5636.4ms (5.636s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:38.527 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712518506 input=40 output=40 duration=8118.2ms (8.118s) {} ==========
+2026-12-08 12:18:38.616 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=101 input=236 output=None duration=23507.5ms (23.508s) {'slots': 50, 'schedule_p95_ms': 28.000000020256266, 'schedule_max_ms': 37.00000001117587} ==========
+2026-12-08 12:18:38.757 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=1 input=244 output=244 duration=5074.9ms (5.075s) {'pending': 8} ==========
+2026-12-08 12:18:38.809 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712518789 input=1 output=1 duration=6009.3ms (6.009s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:38.895 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=1 input=113 output=113 duration=5038.9ms (5.039s) {'pending': 0} ==========
+2026-12-08 12:18:39.861 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712519856566500 input=1 output=0 duration=2067.7ms (2.068s) {'reason': 'Google News link has no public publisher target', 'attempt': 2, 'network_ms': 2067.6714000001084, 'queue_age_ms': 4790.704727172852} ==========
+2026-12-08 12:18:41.493 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712521467 input=1 output=1 duration=2641.9ms (2.642s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:42.013 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712522008 input=1 output=1 duration=3182.5ms (3.182s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:42.096 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712522070 input=52 output=52 duration=3540.1ms (3.540s) {} ==========
+2026-12-08 12:18:43.636 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=151 input=448 output=None duration=23528.9ms (23.529s) {'slots': 50, 'schedule_p95_ms': 28.000000020256266, 'schedule_max_ms': 49.99999998835847} ==========
+2026-12-08 12:18:43.833 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=2 input=459 output=459 duration=5046.9ms (5.047s) {'pending': 0} ==========
+2026-12-08 12:18:43.983 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=2 input=215 output=215 duration=5073.8ms (5.074s) {'pending': 0} ==========
+2026-12-08 12:18:44.235 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712524213 input=62 output=62 duration=5682.6ms (5.683s) {} ==========
+2026-12-08 12:18:44.344 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712524322081800 input=1 output=0 duration=2426.9ms (2.427s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2426.8565000093076, 'queue_age_ms': 404.14953231811523} ==========
+2026-12-08 12:18:44.631 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712524609588800 input=1 output=0 duration=2641.6ms (2.642s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2641.574399982346, 'queue_age_ms': 476.9256114959717} ==========
+2026-12-08 12:18:45.566 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712525540 input=1 output=1 duration=3526.0ms (3.526s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:45.810 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712525790 input=57 output=57 duration=7260.7ms (7.261s) {} ==========
+2026-12-08 12:18:46.210 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712526205 input=1 output=1 duration=4190.0ms (4.190s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:46.814 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712526707 input=44 output=44 duration=8177.0ms (8.177s) {} ==========
+2026-12-08 12:18:48.253 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712528231 input=5 output=5 duration=3985.1ms (3.985s) {} ==========
+2026-12-08 12:18:48.623 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=201 input=579 output=None duration=23518.6ms (23.519s) {'slots': 50, 'schedule_p95_ms': 28.000000020256266, 'schedule_max_ms': 55.99999998230487} ==========
+2026-12-08 12:18:48.720 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712528699 input=1 output=1 duration=9874.5ms (9.874s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:48.928 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712528908 input=83 output=83 duration=4661.3ms (4.661s) {} ==========
+2026-12-08 12:18:49.017 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=3 input=596 output=596 duration=5145.0ms (5.145s) {'pending': 14} ==========
+2026-12-08 12:18:49.028 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=3 input=88 output=88 duration=5013.7ms (5.014s) {'pending': 0} ==========
+2026-12-08 12:18:49.734 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712529712 input=1 output=1 duration=10886.4ms (10.886s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:51.143 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712531137 input=1 output=1 duration=4894.3ms (4.894s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:51.978 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712531955 input=1 output=1 duration=5712.1ms (5.712s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:53.614 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=251 input=763 output=None duration=23501.5ms (23.501s) {'slots': 50, 'schedule_p95_ms': 37.00000001117587, 'schedule_max_ms': 65.0000000023283} ==========
+2026-12-08 12:18:54.153 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=4 input=152 output=152 duration=4996.7ms (4.997s) {'pending': 0} ==========
+2026-12-08 12:18:54.179 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=4 input=800 output=800 duration=5078.2ms (5.078s) {'pending': 17} ==========
+2026-12-08 12:18:54.557 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712534537 input=51 output=51 duration=5595.7ms (5.596s) {} ==========
+2026-12-08 12:18:55.143 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712535122 input=51 output=51 duration=6181.4ms (6.181s) {} ==========
+2026-12-08 12:18:55.565 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712535558 input=1 output=1 duration=3556.9ms (3.557s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:55.617 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712535591 input=4 output=4 duration=6649.6ms (6.650s) {} ==========
+2026-12-08 12:18:57.222 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712537196 input=1 output=1 duration=5195.8ms (5.196s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:57.409 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712537385 input=45 output=45 duration=8444.1ms (8.444s) {} ==========
+2026-12-08 12:18:58.398 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712538384 input=1 output=1 duration=6383.5ms (6.384s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:18:58.741 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=302 input=903 output=None duration=23620.1ms (23.620s) {'slots': 51, 'schedule_p95_ms': 30.999999988125637, 'schedule_max_ms': 40.00000000814907} ==========
+2026-12-08 12:18:59.204 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=5 input=920 output=920 duration=4994.7ms (4.995s) {'pending': 0} ==========
+2026-12-08 12:18:59.231 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=5 input=0 output=0 duration=5028.6ms (5.029s) {'pending': 0} ==========
+2026-12-08 12:18:59.503 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712539480 input=1 output=1 duration=7478.9ms (7.479s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:03.747 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=352 input=1000 output=None duration=23529.9ms (23.530s) {'slots': 50, 'schedule_p95_ms': 90.00000002561137, 'schedule_max_ms': 146.00000000791624} ==========
+2026-12-08 12:19:03.786 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712543760345800 input=1 output=0 duration=2240.9ms (2.241s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2240.869200002635, 'queue_age_ms': 652.3535251617432} ==========
+2026-12-08 12:19:03.905 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712543885450400 input=1 output=0 duration=2581.5ms (2.582s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2581.5142999927048, 'queue_age_ms': 436.83671951293945} ==========
+2026-12-08 12:19:04.153 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712544131929500 input=1 output=0 duration=2161.4ms (2.161s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2161.3966999866534, 'queue_age_ms': 1102.9906272888184} ==========
+2026-12-08 12:19:04.304 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=6 input=1000 output=1000 duration=5074.2ms (5.074s) {'pending': 20} ==========
+2026-12-08 12:19:04.993 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=6 input=178 output=178 duration=5743.9ms (5.744s) {'pending': 0} ==========
+2026-12-08 12:19:05.972 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712545948934300 input=1 output=0 duration=4497.4ms (4.497s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 4497.386500006542, 'queue_age_ms': 584.2816829681396} ==========
+2026-12-08 12:19:06.070 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712546050823800 input=1 output=0 duration=4643.1ms (4.643s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 4643.057899986161, 'queue_age_ms': 539.494514465332} ==========
+2026-12-08 12:19:06.142 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712546118 input=52 output=52 duration=8707.6ms (8.708s) {} ==========
+2026-12-08 12:19:06.224 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712546201696500 input=1 output=0 duration=4274.4ms (4.274s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 4274.37440000358, 'queue_age_ms': 1059.3986511230469} ==========
+2026-12-08 12:19:06.377 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712546354744900 input=1 output=0 duration=2565.0ms (2.565s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2564.9516000121366, 'queue_age_ms': 2922.0075607299805} ==========
+2026-12-08 12:19:06.550 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712546524292200 input=1 output=0 duration=2615.6ms (2.616s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2615.5435999971814, 'queue_age_ms': 3041.1527156829834} ==========
+2026-12-08 12:19:06.617 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712546595435300 input=1 output=0 duration=2439.7ms (2.440s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2439.65109999408, 'queue_age_ms': 3288.5196208953857} ==========
+2026-12-08 12:19:08.148 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712548127 input=1 output=1 duration=8623.3ms (8.623s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:08.454 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712548430 input=100 output=100 duration=11020.3ms (11.020s) {} ==========
+2026-12-08 12:19:08.709 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=402 input=1042 output=None duration=23501.7ms (23.502s) {'slots': 50, 'schedule_p95_ms': 37.00000001117587, 'schedule_max_ms': 240.0000000197906} ==========
+2026-12-08 12:19:08.883 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712548862223000 input=1 output=0 duration=2481.3ms (2.481s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2481.270200019935, 'queue_age_ms': 5513.1425857543945} ==========
+2026-12-08 12:19:09.035 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712549013484800 input=1 output=0 duration=2460.5ms (2.460s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2460.4761000082362, 'queue_age_ms': 5685.418605804443} ==========
+2026-12-08 12:19:09.268 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712549248019800 input=1 output=0 duration=2625.9ms (2.626s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2625.8852000173647, 'queue_age_ms': 5754.5166015625} ==========
+2026-12-08 12:19:09.376 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=7 input=1072 output=1072 duration=5050.5ms (5.051s) {'pending': 22} ==========
+2026-12-08 12:19:09.420 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712549398 input=1 output=1 duration=9894.1ms (9.894s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:09.618 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712549594 input=6 output=6 duration=12184.1ms (12.184s) {} ==========
+2026-12-08 12:19:10.034 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712550013183800 input=1 output=0 duration=4036.3ms (4.036s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 4036.312700016424, 'queue_age_ms': 5108.806610107422} ==========
+2026-12-08 12:19:10.060 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712550035102800 input=1 output=0 duration=3806.5ms (3.806s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 3806.4816999831237, 'queue_age_ms': 5360.034704208374} ==========
+2026-12-08 12:19:10.135 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712550107946200 input=1 output=0 duration=4035.3ms (4.035s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 4035.239899996668, 'queue_age_ms': 5205.01971244812} ==========
+2026-12-08 12:19:10.489 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=7 input=0 output=0 duration=5245.1ms (5.245s) {'pending': 0} ==========
+2026-12-08 12:19:11.233 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712551227 input=1 output=1 duration=11724.1ms (11.724s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:11.361 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712551340 input=20 output=20 duration=13930.2ms (13.930s) {} ==========
+2026-12-08 12:19:11.377 IST INFO fintel_v6.audit.log ========== PUBLISHER_VERIFICATION | PENDING_VERIFICATION | batch=1796712551339761600 input=1 output=0 duration=2431.9ms (2.432s) {'reason': 'Google News link has no public publisher target', 'attempt': 1, 'network_ms': 2431.900299998233, 'queue_age_ms': 8039.7326946258545} ==========
+2026-12-08 12:19:12.773 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | FAILED | batch=1796712552751 input=None output=None duration=13247.6ms (13.248s) {'error': 'ConnectionTimeout'} ==========
+2026-12-08 12:19:13.732 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=452 input=1143 output=None duration=23532.7ms (23.533s) {'slots': 50, 'schedule_p95_ms': 30.999999988125637, 'schedule_max_ms': 53.0000000144355} ==========
+2026-12-08 12:19:14.522 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=8 input=1194 output=1194 duration=5089.5ms (5.090s) {'pending': 1} ==========
+2026-12-08 12:19:16.170 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=8 input=139 output=139 duration=5546.6ms (5.547s) {'pending': 9} ==========
+2026-12-08 12:19:16.813 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712556808 input=44 output=44 duration=5427.9ms (5.428s) {} ==========
+2026-12-08 12:19:17.595 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712557559 input=1 output=1 duration=4779.2ms (4.779s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:17.689 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712557666 input=54 output=54 duration=6287.7ms (6.288s) {} ==========
+2026-12-08 12:19:18.312 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712558305 input=1 output=1 duration=5525.1ms (5.525s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:18.436 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712558410 input=39 output=39 duration=7030.8ms (7.031s) {} ==========
+2026-12-08 12:19:18.740 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=502 input=1185 output=None duration=23522.8ms (23.523s) {'slots': 50, 'schedule_p95_ms': 28.000000020256266, 'schedule_max_ms': 33.99999998509884} ==========
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+2026-12-08 12:19:19.073 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712559048 input=1 output=1 duration=6266.7ms (6.267s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:19.120 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712559097 input=10 output=10 duration=7717.2ms (7.717s) {} ==========
+2026-12-08 12:19:19.598 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=9 input=1211 output=1211 duration=5031.1ms (5.031s) {'pending': 27} ==========
+2026-12-08 12:19:20.845 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712560835 input=1 output=1 duration=8055.6ms (8.056s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:21.217 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=9 input=10 output=10 duration=5014.9ms (5.015s) {'pending': 0} ==========
+2026-12-08 12:19:24.202 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=555 input=1428 output=None duration=23976.8ms (23.977s) {'slots': 53, 'schedule_p95_ms': 240.0000000197906, 'schedule_max_ms': 383.9999999909196} ==========
+2026-12-08 12:19:25.994 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=10 input=1323 output=1323 duration=6344.2ms (6.344s) {'pending': 412} ==========
+2026-12-08 12:19:26.009 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712565905 input=5 output=5 duration=6783.3ms (6.783s) {} ==========
+2026-12-08 12:19:26.361 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712566311 input=1 output=1 duration=5450.8ms (5.451s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:26.709 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=10 input=98 output=98 duration=5442.7ms (5.443s) {'pending': 0} ==========
+2026-12-08 12:19:26.888 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712566857 input=15 output=15 duration=7735.5ms (7.735s) {} ==========
+2026-12-08 12:19:27.052 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712566964 input=1 output=1 duration=6104.0ms (6.104s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:27.935 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712567892 input=38 output=38 duration=8770.9ms (8.771s) {} ==========
+2026-12-08 12:19:28.448 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712568376 input=1 output=1 duration=7517.1ms (7.517s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:29.242 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=606 input=1473 output=None duration=23650.8ms (23.651s) {'slots': 51, 'schedule_p95_ms': 296.0000000020955, 'schedule_max_ms': 478.00000000279397} ==========
+2026-12-08 12:19:29.290 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712569240 input=41 output=41 duration=10118.8ms (10.119s) {} ==========
+2026-12-08 12:19:29.826 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712569710 input=1 output=1 duration=8849.4ms (8.849s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:31.485 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=11 input=1920 output=1920 duration=5420.4ms (5.420s) {'pending': 155} ==========
+2026-12-08 12:19:31.899 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=11 input=1 output=1 duration=5096.8ms (5.097s) {'pending': 0} ==========
+2026-12-08 12:19:33.799 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712573707 input=1 output=1 duration=3857.8ms (3.858s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:34.029 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712573968 input=42 output=42 duration=4671.7ms (4.672s) {} ==========
+2026-12-08 12:19:34.598 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=658 input=1634 output=None duration=23933.9ms (23.934s) {'slots': 52, 'schedule_p95_ms': 271.00000000791624, 'schedule_max_ms': 371.000000013737} ==========
+2026-12-08 12:19:35.076 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712575053 input=21 output=21 duration=5757.8ms (5.758s) {} ==========
+2026-12-08 12:19:35.103 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712574970 input=1 output=1 duration=5122.0ms (5.122s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:35.729 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712575698 input=11 output=11 duration=6402.2ms (6.402s) {} ==========
+2026-12-08 12:19:35.926 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712575900 input=1 output=1 duration=6051.4ms (6.051s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:37.129 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=12 input=123 output=123 duration=5086.6ms (5.087s) {'pending': 0} ==========
+26/12/08 12:19:37 ERROR Inbox: Ignoring error
+org.apache.spark.SparkException: Exception thrown in awaitResult:
+        at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+        at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+        at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+        at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+        at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+        at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:36)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:124)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:123)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:688)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:687)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:725)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133)
+        at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+        at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+        at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+        at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+        at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@127.0.0.1:59512
+        at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:148)
+        at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:144)
+        at scala.concurrent.Future.$anonfun$flatMap$1(Future.scala:307)
+        at scala.concurrent.impl.Promise.$anonfun$transformWith$1(Promise.scala:41)
+        at scala.concurrent.impl.CallbackRunnable.run(Promise.scala:64)
+        at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+        at scala.concurrent.impl.ExecutionContextImpl$$anon$4.execute(ExecutionContextImpl.scala:138)
+        at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+        at scala.concurrent.impl.Promise$DefaultPromise.dispatchOrAddCallback(Promise.scala:316)
+        at scala.concurrent.impl.Promise$DefaultPromise.onComplete(Promise.scala:307)
+        at scala.concurrent.impl.Promise.transformWith(Promise.scala:40)
+        at scala.concurrent.impl.Promise.transformWith$(Promise.scala:38)
+        at scala.concurrent.impl.Promise$DefaultPromise.transformWith(Promise.scala:187)
+        at scala.concurrent.Future.flatMap(Future.scala:306)
+        at scala.concurrent.Future.flatMap$(Future.scala:306)
+        at scala.concurrent.impl.Promise$DefaultPromise.flatMap(Promise.scala:187)
+        at org.apache.spark.rpc.netty.NettyRpcEnv.asyncSetupEndpointRefByURI(NettyRpcEnv.scala:150)
+        ... 17 more
+26/12/08 12:19:37 WARN Executor: Issue communicating with driver in heartbeater
+org.apache.spark.SparkException: Exception thrown in awaitResult:
+        at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+        at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+        at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+        at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+        at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+        at org.apache.spark.storage.BlockManagerMaster.registerBlockManager(BlockManagerMaster.scala:80)
+        at org.apache.spark.storage.BlockManager.reregister(BlockManager.scala:642)
+        at org.apache.spark.executor.Executor.reportHeartBeat(Executor.scala:1223)
+        at org.apache.spark.executor.Executor.$anonfun$heartbeater$1(Executor.scala:295)
+        at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+        at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1928)
+        at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+        at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+        at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+        at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+        at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+        at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+        at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.spark.SparkException: Exception thrown in awaitResult:
+        at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56)
+        at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+        at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+        at org.apache.spark.rpc.RpcEnv.setupEndpointRefByURI(RpcEnv.scala:102)
+        at org.apache.spark.rpc.RpcEnv.setupEndpointRef(RpcEnv.scala:110)
+        at org.apache.spark.util.RpcUtils$.makeDriverRef(RpcUtils.scala:36)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.driverEndpoint$lzycompute(BlockManagerMasterEndpoint.scala:124)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$driverEndpoint(BlockManagerMasterEndpoint.scala:123)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$lzycompute$1(BlockManagerMasterEndpoint.scala:688)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.isExecutorAlive$1(BlockManagerMasterEndpoint.scala:687)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint.org$apache$spark$storage$BlockManagerMasterEndpoint$$register(BlockManagerMasterEndpoint.scala:725)
+        at org.apache.spark.storage.BlockManagerMasterEndpoint$$anonfun$receiveAndReply$1.applyOrElse(BlockManagerMasterEndpoint.scala:133)
+        at org.apache.spark.rpc.netty.Inbox.$anonfun$process$1(Inbox.scala:103)
+        at org.apache.spark.rpc.netty.Inbox.safelyCall(Inbox.scala:213)
+        at org.apache.spark.rpc.netty.Inbox.process(Inbox.scala:100)
+        at org.apache.spark.rpc.netty.MessageLoop.org$apache$spark$rpc$netty$MessageLoop$$receiveLoop(MessageLoop.scala:75)
+        at org.apache.spark.rpc.netty.MessageLoop$$anon$1.run(MessageLoop.scala:41)
+        ... 3 more
+Caused by: org.apache.spark.rpc.RpcEndpointNotFoundException: Cannot find endpoint: spark://CoarseGrainedScheduler@127.0.0.1:59512
+        at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1(NettyRpcEnv.scala:148)
+        at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$asyncSetupEndpointRefByURI$1$adapted(NettyRpcEnv.scala:144)
+        at scala.concurrent.Future.$anonfun$flatMap$1(Future.scala:307)
+        at scala.concurrent.impl.Promise.$anonfun$transformWith$1(Promise.scala:41)
+        at scala.concurrent.impl.CallbackRunnable.run(Promise.scala:64)
+        at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+        at scala.concurrent.impl.ExecutionContextImpl$$anon$4.execute(ExecutionContextImpl.scala:138)
+        at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+        at scala.concurrent.impl.Promise$DefaultPromise.dispatchOrAddCallback(Promise.scala:316)
+        at scala.concurrent.impl.Promise$DefaultPromise.onComplete(Promise.scala:307)
+        at scala.concurrent.impl.Promise.transformWith(Promise.scala:40)
+        at scala.concurrent.impl.Promise.transformWith$(Promise.scala:38)
+        at scala.concurrent.impl.Promise$DefaultPromise.transformWith(Promise.scala:187)
+        at scala.concurrent.Future.flatMap(Future.scala:306)
+        at scala.concurrent.Future.flatMap$(Future.scala:306)
+        at scala.concurrent.impl.Promise$DefaultPromise.flatMap(Promise.scala:187)
+        at org.apache.spark.rpc.netty.NettyRpcEnv.asyncSetupEndpointRefByURI(NettyRpcEnv.scala:150)
+        ... 17 more
+2026-12-08 12:19:37.441 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712577358 input=1 output=1 duration=7508.3ms (7.508s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:37.636 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=12 input=1785 output=1785 duration=6018.4ms (6.018s) {'pending': 175} ==========
+2026-12-08 12:19:38.006 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712577985 input=49 output=49 duration=8688.7ms (8.689s) {} ==========
+2026-12-08 12:19:39.517 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712579424 input=18 output=18 duration=3691.9ms (3.692s) {} ==========
+2026-12-08 12:19:39.720 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=710 input=1798 output=None duration=23827.9ms (23.828s) {'slots': 52, 'schedule_p95_ms': 252.9999999969732, 'schedule_max_ms': 512.0000000169966} ==========
+2026-12-08 12:19:40.122 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712580110 input=8 output=8 duration=4377.7ms (4.378s) {} ==========
+2026-12-08 12:19:40.464 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712580440 input=16 output=16 duration=4707.8ms (4.708s) {} ==========
+2026-12-08 12:19:42.237 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712582144 input=1 output=1 duration=4671.6ms (4.672s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:42.516 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712582458 input=36 output=36 duration=4433.9ms (4.434s) {} ==========
+2026-12-08 12:19:42.583 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712582530 input=1 output=1 duration=5056.1ms (5.056s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:42.643 IST INFO __main__ PREPARE Silver news before starting streaming jobs
+2026-12-08 12:19:43.025 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=13 input=2184 output=2184 duration=5143.5ms (5.143s) {'pending': 74} ==========
+2026-12-08 12:19:44.715 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=13 input=79 output=79 duration=7437.7ms (7.438s) {'pending': 123} ==========
+2026-12-08 12:19:45.015 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=761 input=1840 output=None duration=23934.9ms (23.935s) {'slots': 51, 'schedule_p95_ms': 296.0000000020955, 'schedule_max_ms': 396.00000000791624} ==========
+2026-12-08 12:19:45.862 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712585840 input=56 output=56 duration=5373.8ms (5.374s) {} ==========
+2026-12-08 12:19:46.394 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712586388 input=7 output=7 duration=5922.8ms (5.923s) {} ==========
+2026-12-08 12:19:46.529 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712586484 input=1 output=1 duration=9010.8ms (9.011s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:46.962 IST ERROR __main__ PRIMARY ENGINE FAILURE; JVM process return code: None
+Traceback (most recent call last):
+  File "C:\Users\2000209445\Desktop\fintel_v3\fintel_v6\engine.py", line 85, in main
+    start_news=news.prepare(s, stop)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\fintel_v3\fintel_v6\silver\news.py", line 104, in prepare
+    ledger = s.read.format('delta').load(str(path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\fintel_v3\.venv-v6\Lib\site-packages\pyspark\sql\readwriter.py", line 307, in load
+    return self._df(self._jreader.load(path))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\fintel_v3\.venv-v6\Lib\site-packages\py4j\java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\fintel_v3\.venv-v6\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 185, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [DELTA_TABLE_NOT_FOUND] Delta table `C:/Users/2000209445/Desktop/fintel_v3/.fintel-v6/sim/silver/news` doesn't exist.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\2000209445\Desktop\fintel_v3\fintel_v6\engine.py", line 146, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "C:\Users\2000209445\Desktop\fintel_v3\fintel_v6\engine.py", line 85, in main
+    start_news=news.prepare(s, stop)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\fintel_v3\fintel_v6\silver\news.py", line 104, in prepare
+2026-12-08 12:19:48.117 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712588093 input=60 output=60 duration=7627.9ms (7.628s) {} ==========
+    ledger = s.read.format('delta').load(str(path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\fintel_v3\.venv-v6\Lib\site-packages\pyspark\sql\readwriter.py", line 307, in load
+    return self._df(self._jreader.load(path))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\fintel_v3\.venv-v6\Lib\site-packages\py4j\java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\2000209445\Desktop\fintel_v3\.venv-v6\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 185, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [DELTA_TABLE_NOT_FOUND] Delta table `C:/Users/2000209445/Desktop/fintel_v3/.fintel-v6/sim/silver/news` doesn't exist.
+2026-12-08 12:19:48.337 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712588304 input=1 output=1 duration=10830.7ms (10.831s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:48.586 IST INFO fintel_v6.audit.log ========== PROVIDER_NEWS | SUCCESS | batch=1796712588563 input=38 output=38 duration=6042.1ms (6.042s) {} ==========
+2026-12-08 12:19:48.637 IST INFO fintel_v6.audit.log ========== PRODUCER_STOCK | SUCCESS | batch=14 input=2266 output=2266 duration=4997.7ms (4.998s) {'pending': 0} ==========
+2026-12-08 12:19:48.982 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712588959 input=1 output=1 duration=6356.5ms (6.356s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:49.641 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712589623 input=1 output=1 duration=7020.3ms (7.020s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:49.738 IST INFO fintel_v6.audit.log ========== TICK_CLOCK | SUCCESS | batch=812 input=1977 output=None duration=23539.0ms (23.539s) {'slots': 51, 'schedule_p95_ms': 95.99999999045394, 'schedule_max_ms': 353.00000000279397} ==========
+2026-12-08 12:19:49.904 IST ERROR __main__ ENGINE EXIT 1; pausing producers
+ERROR: The process with PID 19524 (child process of PID 22016) could not be terminated.
+Reason: The operation attempted is not supported.
+ERROR: The process with PID 22016 (child process of PID 28248) could not be terminated.
+Reason: The operation attempted is not supported.
+ERROR: The process with PID 28248 (child process of PID 19492) could not be terminated.
+Reason: The operation attempted is not supported.
+2026-12-08 12:19:50.466 IST INFO fintel_v6.audit.log ========== PRODUCER_NEWS | SUCCESS | batch=14 input=163 output=163 duration=5731.4ms (5.731s) {'pending': 0} ==========
+2026-12-08 12:19:50.468 IST INFO kafka.producer.kafka <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 3 secs timeout.
+2026-12-08 12:19:50.468 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection.
+2026-12-08 12:19:51.353 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712591330 input=1 output=1 duration=1676.8ms (1.677s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:51.894 IST INFO fintel_v6.audit.log ========== PROVIDER_STOCK | SUCCESS | batch=1796712591870 input=1 output=1 duration=2218.1ms (2.218s) {'source': 'previous-session OHLC'} ==========
+2026-12-08 12:19:52.586 IST INFO kafka.producer.kafka <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 3 secs timeout.
+2026-12-08 12:19:52.589 IST INFO kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection.
+2026-12-08 12:19:53.542 IST ERROR __main__ ETL stopped. Dashboard remains available for diagnosis if enabled; Ctrl+C to exit.
